@@ -12,3 +12,6 @@ streamlit run app.py                      # opens http://localhost:8501
 | 🔮 Real-Time What-If | SMV, WIP, incentive and shift sliders → live probability, traffic-light policy alert and K-Means scenario |
 
 Serialized artifacts in `models/`: `decision_tree_model.joblib`, `ann_mlp_model.joblib`, `logistic_regression_model.joblib`, `kmeans_model.joblib`, `standard_scaler.joblib`, `metadata.json`.
+- ** Operational Thresholds & Responsible AI :** Green (<0.30) standard
+monitoring; Yellow (0.30-0.59) review incentive/WIP; Red (>=0.60)
+dispatch technical supervisor before mid-shift.
