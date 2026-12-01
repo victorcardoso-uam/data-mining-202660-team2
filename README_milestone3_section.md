@@ -15,3 +15,4 @@ Serialized artifacts in `models/`: `decision_tree_model.joblib`, `ann_mlp_model.
 - ** Operational Thresholds & Responsible AI :** Green (<0.30) standard
 monitoring; Yellow (0.30-0.59) review incentive/WIP; Red (>=0.60)
 dispatch technical supervisor before mid-shift.
+- **EDA Risk Disparity:** Finishing lines show a 40.3% line-stoppage rate compared to 17.1% in sewing due to upstream dependency and lack of daily incentives.
