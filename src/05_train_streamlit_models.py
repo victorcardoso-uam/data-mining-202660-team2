@@ -1,3 +1,4 @@
+# Preproccesing audit: 506 finishing WIP nulls imputed with 0; stratified 80/20 split applied before StandardScaler to prevent data leakage
 """
 05_train_streamlit_models.py
 Milestone 3 (Activity 23): trains and serializes every model the Streamlit app loads.
